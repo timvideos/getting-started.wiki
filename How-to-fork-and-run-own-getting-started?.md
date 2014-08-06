@@ -7,10 +7,31 @@ If you want to have website like getting-started, with automatic generation with
 ## 1. Content editor - Prose.io
 
 If you want to use Prose as your content editor you should read that part.
+You have two ways to use Prose as your content editor.
+
+Here is what you can do: 
 
 ### Fork and deploy own Prose instance
 
-### Use prose.io
+If you choose to fork and deploy own Prose instance you need to do these steps:
+
+**1. Deploy gatekeeper instance on Heroku or another server.**
+
+Gatekeeper is a simple application that 
+> Enables client-side applications to dance OAuth with GitHub.
+
+Prose.io gatekeeper deployment steps:
+1. `$ git clone git@github.com:prose/gatekeeper.git`
+2. `$ heroku create your-name-gatekeeper`
+3.  Register new application on GitHub (<https://github.com/settings/applications>) -> Click Settings -> Select Applications -> on Developers application section (top of the page) click Register new application -> set homepage url to gatekeeper url (https://your-name-gatekeeper.herokuapp.com) and callback url to prose.io url on GitHub (http://your-name.github.io/prose).
+4. `heroku config:add OAUTH_CLIENT_ID=GITHUB_CLIENT_ID OAUTH_CLIENT_SECRET=GITHUB_CLIENT_SECRET NODE_ENV=production` and change variables to those from GitHub
+5. `git push heroku`
+
+2. Setup Prose editor
+
+
+
+## Use prose.io
 
 You can also use prose.io without any deployment and configuration, just use global instance of prose - <http://prose.io>. If you want to have edit button that redirects you to prose editor just change edit_interface_link attribute in _config.yml to 'http://prose.io/#timvideos/getting-started/edit/master/((filename))'.
 
