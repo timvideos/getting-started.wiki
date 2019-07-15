@@ -1,7 +1,7 @@
 These are the things Carl would like fixed.
 
 https://github.com/timvideos/HDMI2USB-litex-firmware/issues/465
- encoder broken: trunk is on fire! :fire: 
+ encoder broken: trunk is on fire! :fire: Problem is possibly somewhere in https://github.com/timvideos/litex-buildenv/blob/master/gateware/encoder/core.py or https://github.com/timvideos/litex-buildenv/blob/master/gateware/streamer/core.py
 
 https://github.com/timvideos/HDMI2USB-mode-switch/issues/107
 Step towards flashing Opsis less mysterious and more obtainable.  
