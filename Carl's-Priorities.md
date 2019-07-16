@@ -3,9 +3,13 @@ These are the things Carl would like fixed.
 https://github.com/timvideos/HDMI2USB-litex-firmware/issues/465
  encoder broken: trunk is on fire! :fire: Problem is possibly somewhere in https://github.com/timvideos/litex-buildenv/blob/master/gateware/encoder/core.py or https://github.com/timvideos/litex-buildenv/blob/master/gateware/streamer/core.py
 
-https://github.com/timvideos/HDMI2USB-mode-switch/issues/107
-Step towards flashing Opsis less mysterious and more obtainable.  
+docs for building hdmi2usb:
+https://github.com/timvideos/litex-buildenv/wiki/Building-HDMI2USB-Gateware
 
+flashing Opsis is still hard:
+https://github.com/timvideos/HDMI2USB-mode-switch/issues/107
+
+for Atlys (for GSoC 2020)
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=804350#20
 Get the vizzini driver into Linux mainline.  It works, tested, just needs the attention of the right person.
 Find that person.
