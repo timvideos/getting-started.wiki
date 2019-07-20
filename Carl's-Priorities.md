@@ -21,6 +21,9 @@ Find that person.
 https://github.com/timvideos/HDMI2USB-fx2-firmware/issues/13   
 "Serial port drops chars" - we have 100's of workarounds, but they all make it harder to debug.  
 
+map smaller res onto current frame buffer - pad or crop
+https://github.com/timvideos/HDMI2USB-litex-firmware/issues/411
+
 https://github.com/AlphamaxMedia/netv2-fpga
 building the NeTV2 firmware (we just need to do it and report issues if there are any.)
 
