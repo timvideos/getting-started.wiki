@@ -3,6 +3,9 @@ These are the things Carl would like fixed.
 pretty sure https://packages.debian.org/buster/hdmi2usb-udev  does not include this fix: https://github.com/litex-hub/litex-buildenv-udev/commit/63f96694f4bf99701dc453b4258fbb5259142cec
 (and likely a few other fixes)
 can someone chase this - I've failed at it for .... maybe over a year.
+description of broken behaviour:
+https://github.com/litex-hub/litex-buildenv-udev/issues/3#issuecomment-507894498
+
 
 https://github.com/timvideos/HDMI2USB-litex-firmware/issues/465
  encoder broken: trunk is on fire! :fire: Problem is possibly somewhere in https://github.com/timvideos/litex-buildenv/blob/master/gateware/encoder/core.py or https://github.com/timvideos/litex-buildenv/blob/master/gateware/streamer/core.py
